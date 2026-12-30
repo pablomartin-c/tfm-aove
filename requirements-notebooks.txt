@@ -5,3 +5,6 @@ scipy
 seaborn
 statsmodels
 jupyter
+scikit-learn
+xgboost
+pyarrow
